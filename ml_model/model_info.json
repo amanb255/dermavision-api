@@ -1,0 +1,8 @@
+{
+  "model_name": "skin_cancer_cnn",
+  "version": "1.0.0",
+  "input_shape": [28, 28, 3],
+  "output_classes": 7,
+  "trained_on": "HAM10000 dataset",
+  "framework": "tensorflow.keras"
+}
